@@ -18,6 +18,6 @@ jobs:
       - uses: pixta-dev/repository-mirroring-action@674e65a7d483ca28dafaacba0d07351bdcc8bd75
         with:
           target_repo_url:
-            ssh://git@codeberg.org/dsda/dsda-launcher.git
+            ssh://git@codeberg.org/dsda-org/dsda-launcher.git
           ssh_private_key:
             ${{ secrets.CODEBERG_DSDA_MIRROR_KEY }}
