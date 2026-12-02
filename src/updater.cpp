@@ -7,7 +7,9 @@ QString getLatestLauncherVersion()
 
     QNetworkRequest request((QUrl(LAUNCHER_API)));
     request.setHeader(QNetworkRequest::ContentTypeHeader, "application/json");
-    request.setAttribute(QNetworkRequest::FollowRedirectsAttribute, true);
+    #if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
+      request.setAttribute(QNetworkRequest::FollowRedirectsAttribute, true);
+    #endif
     request.setTransferTimeout(10000);
     QNetworkAccessManager nam;
     QNetworkReply *reply = nam.get(request);
@@ -99,7 +101,9 @@ QString getLatestGameVersion()
 
     QNetworkRequest request((QUrl(GAME_API)));
     request.setHeader(QNetworkRequest::ContentTypeHeader, "application/json");
-    request.setAttribute(QNetworkRequest::FollowRedirectsAttribute, true);
+    #if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
+      request.setAttribute(QNetworkRequest::FollowRedirectsAttribute, true);
+    #endif
     request.setTransferTimeout(10000);
     QNetworkAccessManager nam;
     QNetworkReply *reply = nam.get(request);

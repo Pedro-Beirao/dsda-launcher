@@ -1,4 +1,5 @@
 #include "about.h"
+#include "constants.h"
 #include "ui_about.h"
 #include <mainwindow.h>
 
