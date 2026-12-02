@@ -33,7 +33,7 @@ About::~About()
     delete ui;
 }
 
-void About::on_dsda_launch_pushButton_clicked() { QDesktopServices::openUrl(QUrl("https://github.com/dsda-org/dsda-launcher")); }
+void About::on_dsda_launch_pushButton_clicked() { QDesktopServices::openUrl(QUrl(LAUNCHER_REPO)); }
 
 void About::ctrlw() // CTRL+W runs this function close the active window
 {
