@@ -64,6 +64,9 @@
     <keyword>speedrunning</keyword>
   </keywords>
   <releases>
+    <release version="1.5.3" date="2026-12-02" url="https://github.com/dsda-org/dsda-launcher/releases/tag/v1.5.3">
+      <description/>
+    </release>
     <release version="1.5.2" date="2026-10-01" url="https://github.com/dsda-org/dsda-launcher/releases/tag/v1.5.2">
       <description/>
     </release>

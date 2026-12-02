@@ -5,7 +5,7 @@
 #include <QStandardPaths>
 #include <QStringList>
 
-const QString version = "v1.5.2";
+const QString version = "v1.5.3";
 
 const QString LAUNCHER_REPO = "https://github.com/dsda-org/dsda-launcher";
 const QString LAUNCHER_API = "https://api.github.com/repos/dsda-org/dsda-launcher/releases/latest";
